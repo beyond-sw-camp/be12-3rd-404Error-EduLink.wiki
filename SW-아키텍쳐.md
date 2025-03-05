@@ -81,7 +81,7 @@ public class Board {
           </tr>
         </tbody>
 ```
-
+***
 ## 2. 레이어드 아키텍처(Layered Architecture) 적용
 레이어드 아키텍처는 관심사를 분리하여 각 계층이 독립적으로 동작하도록 설계하는 방식입니다.<br>
 이 구조를 사용하면 유지보수성이 향상되고, 특정 레이어를 수정해도 다른 레이어에 영향을 최소화할 수 있습니다.<br>
@@ -145,7 +145,7 @@ public interface BoardRepository extends JpaRepository<Board, Long> {
     Board getBoardByIdx(Long boardIdx);
 }
 ```
-
+***
 ## 3. 아키텍처 선택 이유
 
 ### 유지 보수성 향상
@@ -159,6 +159,8 @@ public interface BoardRepository extends JpaRepository<Board, Long> {
 ### 역할 분리를 통한 협업 효율성 증가
 * 팀원 간 역할을 명확히 분리하여 협업이 쉬워집니다.
 * `Controller`, `Service`, `Repository` 레이어를 나누어 개발하면서 충돌을 최소화할 수 있습니다.
+
+***
 
 ## 4. 결론
 
